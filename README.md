@@ -1,4 +1,3 @@
-# Josh-Pre-Final
 # Generative AI FAQs & Ethical Use Website
 
 ## Overview
@@ -20,6 +19,9 @@ and real-world analogies related to AI use in development work.
 - HTML5
 - CSS3
 - Bootstrap 5
+
+## Screenshots
+(Add screenshots here)
 
 ## Deployment
 (Optional: Add GitHub Pages / Netlify link here)
