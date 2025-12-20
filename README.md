@@ -20,8 +20,5 @@ and real-world analogies related to AI use in development work.
 - CSS3
 - Bootstrap 5
 
-## Screenshots
-(Add screenshots here)
-
 ## Deployment
-(Optional: Add GitHub Pages / Netlify link here)
+https://jwquinto-blip.github.io/Josh-Pre-Final/
